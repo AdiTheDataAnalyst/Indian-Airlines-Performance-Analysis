@@ -15,6 +15,10 @@ The dashboard covers five airlines:
 - SpiceJet
 - Star Air
 
+<img width="1301" height="726" alt="Screenshot 2026-12-10 120221" src="https://github.com/user-attachments/assets/d18c24a2-4f38-43de-9f8a-7d1c58e459f8" />
+<img width="1305" height="727" alt="Screenshot 2026-12-10 120146" src="https://github.com/user-attachments/assets/15ec2a61-0513-4774-b048-6d4e51d943fe" />
+
+
 ## 🎯 Project Objectives
 
 - Analyze the operational performance of Indian airlines.
